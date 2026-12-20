@@ -74,8 +74,7 @@ sql_agent = create_sql_agent(
 print("[System] Agent online. Ready for natural language queries.\n")
 
 executive_query = (
-    "Calculate the total net profit (revenue minus costs) across all departments "
-    "for Q3. Only include approved transactions."
+    "Tell me the transaction number and department name for transactions with maximum profit (revenue - costs)."
 )
 
 print("="*40)
